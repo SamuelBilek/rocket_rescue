@@ -1,0 +1,7 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:VisualElement style="flex-grow: initial; height: 35px; flex-direction: row;">
+        <ui:VisualElement style="flex-grow: 1; height: 37px;" />
+        <ui:ProgressBar value="22.1" title="Fuel" name="FuelBar" style="flex-grow: 0; width: 240px;" />
+        <ui:ProgressBar value="22" title="Astronauts Remaining" name="SavableRemainingBar" />
+    </ui:VisualElement>
+</ui:UXML>

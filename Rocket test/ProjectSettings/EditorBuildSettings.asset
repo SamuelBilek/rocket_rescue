@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: 36e9660d18c30a5449edba6cd5a9eb40
+  - enabled: 1
+    path: Assets/Scenes/ControlsScene.unity
+    guid: 1d1bdbe0e91678e4aa47af3d4d46b72e
+  - enabled: 1
+    path: Assets/Scenes/LevelAsteroids.unity
+    guid: 0633c6a31f994ed4caa3710009bc731f
+  - enabled: 1
+    path: Assets/Scenes/WinScreen.unity
+    guid: e899be3ca7e3916458fc293107e462b5
+  - enabled: 1
+    path: Assets/Scenes/LossScreen.unity
+    guid: 0ab6126130cdda7449db6af273314267
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  m_UseUCBPForAssetBundles: 0
