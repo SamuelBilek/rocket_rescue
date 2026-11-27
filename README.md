@@ -13,3 +13,5 @@ Steer the ambulance spaceship through an asteroid field and save five astronauts
 
 This game was created during a game jam at polygoniq
 authors: Sam, Kiraa, Mikulas, Prokop
+
+![Screenshot](docs/screenshot.jpg)
